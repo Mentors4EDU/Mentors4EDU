@@ -22,7 +22,7 @@ Outside of code, there is my research work:
   <summary>⚡ Recent GitHub Activity</summary>
   <br/>
   
-[![Andrew's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Mentors4EDU&bg_color=000000&color=FFFFFF&line=0aad45&point=1837f8&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Mentors4EDU's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mentors4EDU&theme=github-compact&bg_color=000000&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 </details>
 
 <h3 align='left'><i>Some of My Projects 💻</i></h2>
